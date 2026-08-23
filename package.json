@@ -1,0 +1,9 @@
+{
+  "name": "moroarte-gran-kan",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test js/engine/hex.test.js js/engine/rules.test.js js/ai/gengis.test.js",
+    "start": "node js/server.js"
+  }
+}
